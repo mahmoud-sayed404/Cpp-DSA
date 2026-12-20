@@ -91,3 +91,10 @@ The `Front` pointer tracks the first element, while `Rear` tracks the last inser
 Modulo operation (`% Capacity`) is used to make the queue circular and reuse empty spaces efficiently.
 
 ---
+
+
+# Technologies Used
+- C++
+- OOP (Object-Oriented Programming)
+- Pointers & Dynamic Memory Allocation
+
